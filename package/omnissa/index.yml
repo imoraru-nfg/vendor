@@ -1,0 +1,15 @@
+id: 7b72c9d4-8d96-4350-a214-59544ed36438
+name: Omnissa
+description: Digital workspace software company, formerly VMware's End-User Computing business. Makes Workspace ONE and Horizon.
+imageUrl: https://cdn.auditmation.io/logos/omnissa.svg
+logo: https://cdn.auditmation.io/logos/omnissa.svg
+code: omnissa
+type: vendor
+ownerId: 00000000-0000-0000-0000-000000000000
+status: active
+url: https://www.omnissa.com/
+tags: []
+aliases:
+  - VMware End-User Computing
+cpeVendors:
+  - omnissa
