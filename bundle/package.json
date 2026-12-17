@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/vendor-bundle",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "description": "All installable vendors",
   "author": "team@auditmation.io",
   "license": "ISC",
@@ -425,6 +425,7 @@
     "@zerobias-org/vendor-sysdig": "2.0.2",
     "@zerobias-org/vendor-tableau": "2.0.2",
     "@zerobias-org/vendor-tabnine": "2.0.2",
+    "@zerobias-org/vendor-tailscale": "1.0.0",
     "@zerobias-org/vendor-tanium": "2.0.2",
     "@zerobias-org/vendor-tauri": "2.0.2",
     "@zerobias-org/vendor-telos": "2.0.2",
