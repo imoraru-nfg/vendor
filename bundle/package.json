@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/vendor-bundle",
-  "version": "1.0.39",
+  "version": "1.0.40",
   "description": "All installable vendors",
   "author": "team@auditmation.io",
   "license": "ISC",
@@ -450,6 +450,7 @@
     "@zerobias-org/vendor-tw": "2.0.2",
     "@zerobias-org/vendor-twilio": "2.0.2",
     "@zerobias-org/vendor-uae": "2.0.2",
+    "@zerobias-org/vendor-ubiquiti": "1.0.0",
     "@zerobias-org/vendor-uibakery": "2.0.2",
     "@zerobias-org/vendor-ukg": "2.0.2",
     "@zerobias-org/vendor-ul": "2.0.2",
