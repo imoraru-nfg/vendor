@@ -16,3 +16,4 @@ aliases:
   - UI
 cpeVendors:
   - ui
+  - ubnt
