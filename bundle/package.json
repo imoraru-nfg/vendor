@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/vendor-bundle",
-  "version": "1.0.40",
+  "version": "1.0.41",
   "description": "All installable vendors",
   "author": "team@auditmation.io",
   "license": "ISC",
@@ -307,6 +307,7 @@
     "@zerobias-org/vendor-octoxlabs": "2.0.2",
     "@zerobias-org/vendor-offsec": "1.0.2",
     "@zerobias-org/vendor-okta": "2.0.3",
+    "@zerobias-org/vendor-omnissa": "1.0.0",
     "@zerobias-org/vendor-onspring": "2.0.2",
     "@zerobias-org/vendor-openai": "2.0.2",
     "@zerobias-org/vendor-opencre": "2.0.2",
