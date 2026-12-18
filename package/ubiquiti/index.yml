@@ -1,0 +1,18 @@
+id: b1454c69-f74e-4449-843d-379cd4911558
+name: Ubiquiti
+description: >-
+  Ubiquiti Inc. designs networking, security, and connectivity technology, including the UniFi platform (gateways, switches, Wi-Fi access points, cameras, door access, UniFi OS consoles, and the cloud Site Manager) and the UISP, airMAX, and AmpliFi product lines.
+imageUrl: https://cdn.auditmation.io/logos/ubiquiti.svg
+logo: https://cdn.auditmation.io/logos/ubiquiti.svg
+code: ubiquiti
+type: vendor
+ownerId: 00000000-0000-0000-0000-000000000000
+status: active
+url: https://ui.com
+tags: []
+aliases:
+  - Ubiquiti Inc.
+  - Ubiquiti Networks
+  - UI
+cpeVendors:
+  - ui
